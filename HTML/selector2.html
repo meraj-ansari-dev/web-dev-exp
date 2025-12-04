@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS selectors</title>
+    <style>
+        #main p{
+            color:blue;
+            font-size: 18px;
+            border: 2px solid black;
+            padding: 10px;
+            background-color:lightgray;
+        }
+        main >p{
+            background-color:cadetblue;
+        }
+        main ~p{
+            background-color:red ;
+        }
+    </style>
+</head>
+<body>
+    <!--css combinators-->
+    <div>
+        <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eum earum atque ullam unde eos amet recusandae nisi, nobis commodi officiis impedit fugiat provident ab at beatae, officia, itaque error architecto.
+        </p>
+        <div>
+            <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iste excepturi tenetur porro nisi cupiditate veniam magnam? Quas ullam illum dolorem aspernatur corrupti cum neque itaque aliquid labore iure! Sed, vitae?
+            </p>
+        </div>
+        <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sed explicabo deserunt eos, atque pariatur sit, iure molestiae quidem adipisci quam numquam labore autem eveniet, doloremque a eaque modi qui nisi!
+        </p>
+    </div>
+</body>
+</html>
